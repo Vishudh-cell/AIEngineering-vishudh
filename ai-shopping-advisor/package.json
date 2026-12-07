@@ -1,0 +1,22 @@
+{
+  "name": "ai-shopping-advisor",
+  "version": "1.0.0",
+  "description": "AI Shopping Advisor and Market Comparison Agent using Express, LangChain createAgent, Gemini, Tavily Search, and Zod",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "check:logic": "node scripts/checkLogic.js",
+    "check:agent": "node scripts/checkAgent.js"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "@langchain/tavily": "latest",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "latest",
+    "zod": "^3.25.76"
+  }
+}

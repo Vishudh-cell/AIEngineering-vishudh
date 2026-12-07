@@ -1,0 +1,21 @@
+{
+  "name": "ai-university-helpdesk-agent",
+  "version": "1.0.0",
+  "description": "AI University Helpdesk Agent using Express, LangChain createAgent, Gemini, Zod, and a custom lookup tool",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "check:tool": "node scripts/checkTool.js",
+    "check:agent": "node scripts/checkAgent.js"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "latest",
+    "zod": "^3.25.76"
+  }
+}
